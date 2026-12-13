@@ -12,65 +12,117 @@
 
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav class="section-nav" aria-label="Main sections">
+    <a href="#news">News</a>
+    <a href="#selected-publications">Publications</a>
+    <a href="#impact-outreach">Impact</a>
+    <a href="#academic-services">Services</a>
+    <a href="#awards">Awards</a>
+  </nav>
+
   <main id="main-content">
-  <table role="presentation" style="width:100%;max-width:900px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-    <tr style="padding:0px">
-      <td style="padding:0px">
-        <table class="profile-section" role="presentation" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr style="padding:0px">
-            <td style="padding:2.5%;width:63%;vertical-align:middle">
-              <div class="name-row">
-                <h1 class="name">Hezhen "Alex" Hu</h1>
-              </div>
-              <p style="text-align: justify; text-justify: inter-word;"> 
-                I am a postdoctoral fellow in <a href="https://www.vita-group.space/">VITA group</a> in <a href="https://www.utexas.edu/">University of Texas at Austin (UT Austin)</a>, working with Prof. <a href="https://scholar.google.com/citations?user=pxFyKAIAAAAJ&hl=zh-CN">Atlas Wang</a> and Prof. <a href="https://geopavlakos.github.io/">Georgios Pavlakos</a>.
-                My research aims to build human-centered AI systems that treat human communication and interaction as first-class capabilities, grounded in embodiment and real-world context, enabling physically and socially meaningful interactions between people and AI. This vision has translated into sustained real-world deployments for Deaf communities.
-                In parallel, I have deeply engaged in education and outreach.
-              </p>
-              <p style="text-align: justify; text-justify: inter-word;">
-              I got my PhD degree from <a href="https://en.ustc.edu.cn/">University of Science and Technology of China (USTC)</a>, supervised by Prof. <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a> and Prof. <a href="http://staff.ustc.edu.cn/~lihq/en/">Houqiang Li</a>. I served as a leader in the <a href="https://ustc-slr.github.io/">VSLRG</a> research team of sign language understanding.
-              From May 2022 to February 2023, I was fortunate to work as a research intern at <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/">Microsoft Research Asia</a>, supervised by <a href="https://jianminbao.github.io/">Jianmin Bao</a>, <a href="https://www.dongdongchen.bid/">Dongdong Chen</a>, Lu Yuan, <a href="http://www.dongchen.pro/">Dong Chen</a>, and Fang Wen. 
-              </p>
-              <!-- <p> I'm interested in human avatar modeling, 3D represenation, sign language understanding, large-scale pre-training, and etc. 
-              </p> -->
-              <p>
-                <strong>Please feel free to contact me if you are interested in the above topics and want to collaborate with me.</strong>
-              </p>
+    <header class="profile-section" id="about">
+      <div class="profile-intro">
+        <h1 class="name">Hezhen &ldquo;Alex&rdquo; Hu</h1>
+        <p>I am a <strong>Research Scientist</strong> in the <a href="https://www.vita-group.space/">VITA Group</a> at <a href="https://www.utexas.edu/">The University of Texas at Austin (UT Austin)</a>, working with Prof. <a href="https://scholar.google.com/citations?user=pxFyKAIAAAAJ&hl=zh-CN">Atlas Wang</a> and Prof. <a href="https://geopavlakos.github.io/">Georgios Pavlakos</a>.</p>
+      </div>
+      <div class="profile-aside">
+        <div class="profile-photo">
+          <a href="images/Self.jpg" aria-label="Open a larger profile photo of Hezhen &quot;Alex&quot; Hu">
+            <img alt="Hezhen &quot;Alex&quot; Hu" src="images/Self.jpg" width="216" height="216">
+          </a>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:alexhu@utexas.edu" aria-label="Email Hezhen &quot;Alex&quot; Hu">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/>
+            </svg>
+            Email
+          </a>
+          <a href="https://scholar.google.com/citations?user=Fff-9WAAAAAJ" aria-label="Hezhen &quot;Alex&quot; Hu on Google Scholar">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+              <path d="m1 9 11-5 11 5-11 5zM5 11v5q7 6 14 0v-5M22 10v7"/>
+            </svg>
+            Google Scholar
+          </a>
+        </div>
+      </div>
+      <div class="profile-research">
+        <p>My research aims to build <strong>the human layer of spatial intelligence</strong>, enabling AI systems to move <strong>from watching people to working with people</strong>. I develop computational models that learn fine-grained human motion, recover detailed 3D human states, and capture the dynamics of human interactions from everyday visual observations.
+          <strong>I argue that a key step toward realizing this vision is to advance human-centric visual perception</strong>, enabling AI systems to anticipate human responses, recognize unspoken needs, and coordinate their actions with people in real-world environments.
+          My research has contributed to real-world deployments of accessible AI technologies supporting Deaf communities. I am also deeply committed to education, mentoring, and outreach.</p>
+        <details class="background">
+          <summary>Education &amp; experience</summary>
+          <p>I got my PhD degree from <a href="https://en.ustc.edu.cn/">University of Science and Technology of China (USTC)</a>, supervised by Prof. <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a> and Prof. <a href="http://staff.ustc.edu.cn/~lihq/en/">Houqiang Li</a>. I served as a leader in the <a href="https://ustc-slr.github.io/">VSLRG</a> research team of sign language understanding.
+          From May 2022 to February 2023, I was fortunate to work as a research intern at <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/">Microsoft Research Asia</a>, supervised by <a href="https://jianminbao.github.io/">Jianmin Bao</a>, <a href="https://www.dongdongchen.bid/">Dongdong Chen</a>, Lu Yuan, <a href="http://www.dongchen.pro/">Dong Chen</a>, and Fang Wen.</p>
+        </details>
+      </div>
+      <p class="collaboration">Please feel free to <a href="mailto:alexhu@utexas.edu">contact me</a> if you are interested in the above topics and want to collaborate with me.</p>
+    </header>
 
-              <p class="contact-links" style="text-align:center">
-                <a href="mailto:alexhu@utexas.edu" aria-label="Email Hezhen &quot;Alex&quot; Hu">Email</a> &nbsp/&nbsp
-                <!-- <a href="data/JonBarron-CV.pdf">CV</a> &nbsp/&nbsp -->
-                <!-- <a href="data/JonBarron-bio.txt">Bio</a> &nbsp/&nbsp -->
-                <a href="https://scholar.google.com/citations?user=Fff-9WAAAAAJ" aria-label="Hezhen &quot;Alex&quot; Hu on Google Scholar">Google Scholar</a> 
-                <!-- &nbsp/&nbsp -->
-                <!-- <a href="https://github.com/AlexHu123">Github</a> -->
-              </p>
-            </td>
-            <td style="padding:2.5%;width:40%;max-width:40%">
-              <a href="images/Self.jpg" aria-label="Open a larger profile photo of Hezhen &quot;Alex&quot; Hu"><img style="width:100%;max-width:100%;object-fit:cover;border-radius:50%;" alt="Hezhen &quot;Alex&quot; Hu profile photo" src="images/Self.jpg" class="hoverZoomLink"></a>
-            </td>
-          </tr>
-        </tbody></table>
-
-        <nav class="section-nav" aria-label="Main sections">
-          <a href="#news">News</a>
-          <a href="#selected-publications">Publications</a>
-          <a href="#impact-outreach">Impact</a>
-          <a href="#academic-services">Services</a>
-          <a href="#awards">Awards</a>
-        </nav>
+    <dialog class="image-viewer" id="rodin-comparison" aria-labelledby="rodin-title">
+      <header>
+        <h3 id="rodin-title">RodinHuman</h3>
+        <span id="rodin-instructions">Drag to compare</span>
+        <form method="dialog">
+          <button aria-label="Close comparison" autofocus>
+            <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+          </button>
+        </form>
+      </header>
+      <div class="rodin-view">
+        <div class="rodin-layer">
+          <img src="rodinhuman/avatars.webp" width="1920" height="1080" alt="Four reconstructed 3D avatars in a gallery, each modeled from a single image.">
+          <span class="rodin-label">Rendered avatars</span>
+        </div>
+        <div class="rodin-layer rodin-voxels">
+          <img src="rodinhuman/voxels.webp" width="1920" height="1080" alt="The same four poses visualized as voxels, with finer cells around the faces.">
+          <span class="rodin-label">Adaptive voxels</span>
+        </div>
+        <input class="rodin-slider" type="range" min="0" max="100" value="52" step="0.5" hidden
+               aria-label="Compare adaptive voxels and rendered avatars" aria-describedby="rodin-instructions">
+        <div class="rodin-handle" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m8 7-5 5 5 5M16 7l5 5-5 5"/>
+          </svg>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="rodin-player demo-player" id="rodin-player" aria-labelledby="rodin-player-title">
+      <header>
+        <h3 id="rodin-player-title">RodinHuman</h3>
+        <form method="dialog">
+          <button aria-label="Close video" autofocus>
+            <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+          </button>
+        </form>
+      </header>
+      <video controls playsinline preload="none" aria-label="RodinHuman method, comparisons, reconstructions, animation and local edits" aria-describedby="rodin-video-description"></video>
+      <p class="demo-error" hidden>Unable to play this video. <a href="rodinhuman/demo.mp4">Open the MP4 directly</a>.</p>
+      <div class="rodin-chapters" role="group" aria-label="Video chapters">
+        <button data-start="0">Overview</button>
+        <button data-start="36">Comparison</button>
+        <button data-start="79">Results</button>
+        <button data-start="141">Animation</button>
+        <button data-start="155">Editing</button>
+      </div>
+      <span id="rodin-video-description" hidden>The video shows smaller voxels around the face, then compares avatars from the same photos across four methods. Rotating views reveal the reconstructed clothing and poses. The final examples show the avatars moving and objects being added, removed or replaced.</span>
+    </dialog>
+    <script src="rodinhuman/showcase.js" defer></script>
 
         <table role="presentation" width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
           <tr>
             <td>
               <h2 id="news">News</h2>
               <ul>
+                <li>2026.11:&nbsp;We will organize the <a href="https://signm2c.github.io/">From Models to Conversations (SignM2C)</a> workshop at CHI 2027.</li>
                 <li>2026.08:&nbsp;IEEE TCSVT Special Issue on <a href="https://ieee-cas.org/files/ieeecass/2026-08/2026-tcsvt-si-proposal-pub.pdf">Spatial Intelligence</a> is online, with submissions due November 20, 2026.</li>
+                <li>2026.07:&nbsp;Sony invited me to give a talk.</li>
                 <li>2026.07:&nbsp;Our <a href="https://arlo0o.github.io/Grounded-Driving-World-Models_Workshop/">Grounded 4D Multimodal World Models</a> workshop has been accepted at CoRL 2026, and the call for papers is now open.</li>
                 <li>2026.06:&nbsp;PHOSA is accepted by ECCV 2026 and Mastering Regional 3DGS is accepted by IJCV.</li>
                 <li>2026.06:&nbsp;Selected as a finalist for the <a href="https://e2e3d.github.io/rising_star.html">Rising Star Award for Spatial Intelligence</a> at the E2E3D Workshop @ CVPR 2026.</li>
                 <li>2026.04:&nbsp;We will organize the 3rd <a href="https://sites.google.com/view/3d-humans-eccv2026">3D Human workshop</a> at ECCV 2026.</li>
-                <li>2026.04:&nbsp;Invited to join AI-Communication Access Coalition. More details on the way!</li>
+                <li>2026.04:&nbsp;Invited to join the <a href="#ai-cac">AI Communication Access Coalition (AI-CAC)</a> as a founding member.</li>
                 <li>2026.04:&nbsp;HumanNOVA is selected as Highlight by CVPR 2026.</li>
                 <li>2026.02:&nbsp;2 x main papers + 2 x findings accepted by CVPR 2026.</li>
                 <li>2026.01:&nbsp;We will organize the 1st <a href="https://genai4sl.github.io/">GenSign</a> workshop at CVPR 2026.</li>
@@ -82,396 +134,313 @@
 
 
 
-        <table role="presentation" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
-              <h2 id="selected-publications">Selected Publications</h2>
-              <p>
-                Representative papers are <span class="highlight">highlighted</span>.
-                For the full list, please refer to <a href="https://scholar.google.com/citations?user=Fff-9WAAAAAJ&hl=en">Google Scholar</a>.
-              </p>
-            </td>
-          </tr>
-        </tbody></table>
-        <table class="publication-list" role="presentation" aria-labelledby="selected-publications" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-		
-    <tr bgcolor="#ffffd0">
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="images/HumanNOVA.png" alt="HumanNOVA paper preview image" width="260" style="border-style: none">
-      </td>
-      <td width="75%" valign="middle">
-        <span class="paper-title">HumanNOVA: Photorealistic, Universal and Rapid 3D Human Avatar Modeling from a Single Image</span>
-        <br>
-        <strong>Hezhen Hu</strong>,
-        <a href="https://wangbo-zhao.github.io/">Wangbo Zhao</a>,
-        <a href="https://guolanqing.github.io/">Lanqing Guo</a>,
-        <a href="https://hwjiang1510.github.io/">Hanwen Jiang</a>,
-        Jonathan C. Liu,
-        <a href="https://zhiwenfan.github.io/">Zhiwen Fan</a>,
-        <a href="https://kaiwang960112.github.io/">Kai Wang</a>,
-        <a href="https://scholar.google.com/citations?user=pxFyKAIAAAAJ&hl=en">Atlas Wang</a>,
-        <a href="https://geopavlakos.github.io/">Georgios Pavlakos</a>,
-        <br>
-        <em>Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2026
-        <br>
-        <a href="https://humannova.github.io/">Project</a>
-        <p>Photorealistic, universal and rapid 3D human avatar modeling from a single image. </p>
-      </td>
-    </tr>
+      <section class="publications" aria-labelledby="selected-publications">
+        <header class="pub-heading">
+          <h2 id="selected-publications">Selected Publications</h2>
+          <a href="https://scholar.google.com/citations?user=Fff-9WAAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">&#8599;</span></a>
+        </header>
 
-    <tr bgcolor="#ffffd0">
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="images/EVA.jpg" alt="Expressive Gaussian Human Avatars paper preview image" width="260" style="border-style: none">
-      </td>
-      <td width="75%" valign="middle">
-        <a href="https://arxiv.org/abs/2407.03204">
-          <span class="paper-title">Expressive Gaussian Human Avatars from Monocular RGB Video</span>
-        </a>
-        <br>
-        <strong>Hezhen Hu</strong>,
-        <a href="https://zhiwenfan.github.io/">Zhiwen Fan</a>,
-        <a href="https://chikayan.github.io/">Tianhao Wu</a>,
-        <a href="https://scholar.google.com/citations?user=34s2YS0AAAAJ&hl=en">Yihan Xi</a>,
-        <a href="https://seoyoung1215.github.io/">Seoyoung Lee</a>,
-        <a href="https://geopavlakos.github.io/">Georgios Pavlakos</a>,
-        <a href="https://scholar.google.com/citations?user=pxFyKAIAAAAJ&hl=en">Atlas Wang</a>,
-        <br>
-        <em>Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2024
-        <br>
-        <!-- <a href="data/B3DO_ICCV_2011.bib">bibtex</a> / -->
-        <a href="https://evahuman.github.io/">Project</a>
-        <p><em><strong>Expressive</strong></em> animatable avatar (hand & face), learn from in-the-wild monocular RGB video (<em><strong>no SMPL-X annotation required</strong></em>). </p>
-      </td>
-    </tr>
+        <section class="research-highlights" aria-labelledby="featured">
+          <header class="pub-heading">
+            <h3 id="featured">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="m12 1.8 3.1 6.5 7.2 1-5.2 5.1 1.2 7.2-6.3-3.4-6.3 3.4 1.2-7.2-5.2-5.1 7.2-1z"/></svg>
+              Highlights
+            </h3>
+            <div class="pub-tools"><button class="toggle-previews" type="button" aria-label="Pause previews" hidden>Pause previews</button></div>
+          </header>
+          <div class="pub-showcase">
+            <article id="rodinhuman-paper" class="pub-lead">
+              <a class="pub-demo" id="rodinhuman" href="rodinhuman/demo.mp4" data-player="rodin-player" aria-label="Watch the full RodinHuman demo">
+                <video muted loop playsinline preload="none" poster="publications/rodinhuman.jpg" src="publications/rodinhuman.mp4" aria-label="Adaptive voxels give way to reconstructed avatars and a close-up of facial details."></video>
+                <svg class="expand-demo" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m8 0h4v-4"/></svg>
+              </a>
+              <div class="pub-info">
+                <div class="pub-meta"><h4>RodinHuman</h4></div>
+                <p class="pub-title">Generalizable 3D Human Avatar Modeling with Fine Details</p>
+                <p class="pub-summary">Under Review</p>
+                <div class="pub-links"><a href="rodinhuman/demo.mp4" data-player="rodin-player"><svg viewBox="0 0 20 20" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M5 3l12 7-12 7z"/></svg> Full demo</a><a class="compare-rodin" href="rodinhuman/voxels.webp">Interactive comparison</a></div>
+              </div>
+            </article>
+            <article id="humannova" class="pub-lead">
+              <a class="pub-demo" href="https://humannova.github.io/" aria-label="Rotate HumanNOVA reconstructions and compare them with the input photos">
+                <video muted loop playsinline preload="none" poster="publications/humannova.jpg" src="publications/humannova.mp4" aria-label="A single photograph and a rotating 3D reconstruction of the same dancer."></video>
+                <svg class="expand-demo" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m8 0h4v-4"/></svg>
+              </a>
+              <div class="pub-info">
+                <div class="pub-meta"><h4>HumanNOVA</h4><span>CVPR 2026 <span class="pub-highlight">Highlight</span></span></div>
+                <p class="pub-title">Photorealistic, Universal and Rapid 3D Human Avatar Modeling from a Single Image</p>
+                <p class="authors"><strong>Hezhen Hu</strong>, <a href="https://wangbo-zhao.github.io/">Wangbo Zhao</a>, <a href="https://guolanqing.github.io/">Lanqing Guo</a>, <a href="https://hwjiang1510.github.io/">Hanwen Jiang</a>, Jonathan C. Liu, <a href="https://zhiwenfan.github.io/">Zhiwen Fan</a>, <a href="https://kaiwang960112.github.io/">Kai Wang</a>, <a href="https://scholar.google.com/citations?user=pxFyKAIAAAAJ&hl=en">Atlas Wang</a>, <a href="https://geopavlakos.github.io/">Georgios Pavlakos</a></p>
+                <div class="pub-links"><a href="https://arxiv.org/abs/2606.02573">Paper</a><a href="https://humannova.github.io/">Project</a><a class="nova-launch" href="https://humannova.github.io/">360° view</a></div>
+              </div>
+            </article>
+            <article id="signbert" class="pub-lead">
+              <a class="pub-demo" href="publications/signbert.mp4" data-player="publication-player" data-title="SignBERT masked hand modeling" data-loop aria-label="Watch SignBERT masked hand modeling">
+                <video muted loop playsinline preload="none" poster="publications/signbert.jpg" src="publications/signbert.mp4" aria-label="SignBERT masks a hand pose and reconstructs it from the surrounding video frames."></video>
+                <svg class="expand-demo" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m8 0h4v-4"/></svg>
+              </a>
+              <div class="pub-info">
+                <div class="pub-meta"><h4>SignBERT Series</h4></div>
+                <div class="series-papers">
+                  <a id="signbert-plus" href="https://arxiv.org/abs/2305.04868" title="SignBERT+: Hand-model-aware Self-supervised Pre-training for Sign Language Understanding" aria-label="SignBERT+: Hand-model-aware Self-supervised Pre-training for Sign Language Understanding, TPAMI2023"><span>SignBERT+ <span aria-hidden="true">&#8599;</span></span><span>TPAMI2023</span></a>
+                  <a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Hu_SignBERT_Pre-Training_of_Hand-Model-Aware_Representation_for_Sign_Language_Recognition_ICCV_2021_paper.pdf" title="SignBERT: Pre-Training of Hand-Model-Aware Representation for Sign Language Recognition" aria-label="SignBERT: Pre-Training of Hand-Model-Aware Representation for Sign Language Recognition, ICCV 2021"><span>SignBERT <span aria-hidden="true">&#8599;</span></span><span>ICCV 2021</span></a>
+                </div>
+                <p class="authors"><strong>Hezhen Hu</strong>, <a href="https://scholar.google.com/citations?user=v-ASmMIAAAAJ&hl=en">Weichao Zhao</a>, <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a>, <a href="http://staff.ustc.edu.cn/~lihq/">Houqiang Li</a></p>
+                <div class="pub-links"><a href="https://signbert-zoo.github.io/">Project</a></div>
+              </div>
+            </article>
+          </div>
+        </section>
 
-
-    <tr bgcolor="#ffffd0">
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="images/SignBERT+.png" alt="SignBERT+ paper preview image" width="260" style="border-style: none">
-      </td>
-      <td width="75%" valign="middle">
-        <a href="https://arxiv.org/abs/2305.04868">
-          <span class="paper-title">SignBERT+: Hand-model-aware Self-supervised Pre-training for Sign Language Understanding</span>
-        </a>
-        <br>
-        <strong>Hezhen Hu</strong>,
-        <a href="https://scholar.google.com/citations?user=v-ASmMIAAAAJ&hl=en">Weichao Zhao</a>,
-        <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a>,
-        <a href="http://staff.ustc.edu.cn/~lihq/">Houqiang Li</a>,
-        <br>
-        <em>IEEE Transactions on Pattern Analysis and Machine Intelligence (<strong>TPAMI</strong>)</em>, 2023
-        <br>
-        <!-- <a href="data/B3DO_ICCV_2011.bib">bibtex</a> / -->
-        <a href="https://signbert-zoo.github.io/">Project</a>
-        <p>[Extension of SignBERT] The <em><strong>first</strong></em> self-supervised pre-training framework in sign language understanding. </p>
-      </td>
-    </tr>
-
-<tr style="height:20px">
-  <td colspan="2"></td>
-</tr>
-
-    <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="images/MMHU.jpg" alt="MMHU benchmark paper preview image" width="260" style="border-style: none">
-      </td>
-      <td width="75%" valign="middle">
-        <a href="https://arxiv.org/abs/2507.12463">
-          <span class="paper-title">MMHU: A Massive-Scale Multimodal Benchmark for Human Behavior Understanding</span>
-        </a>
-        <br>
-        <a href="https://shadowiterator.github.io/">Renjie Li</a>,
-        Ruijie Ye,
-        Mingyang Wu,
-        <a href="https://www.haofrankyang.net/">Hao (Frank) Yang</a>,
-        <a href="https://zhiwenfan.github.io/">Zhiwen Fan</a>,
-        <strong>Hezhen Hu*</strong>,
-        <a href="https://vztu.github.io/">Zhengzhong Tu</a>,
-        <br>
-        <em>Preprint</em>
-        <br>
-        <p> A scalable data annotation pipeline for context-aware human understanding. </p>
-      </td>
-    </tr>
-
-
-
-    <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="images/VLM_3R.png" alt="VLM-3R paper preview image" width="260" style="border-style: none">
-      </td>
-      <td width="75%" valign="middle">
-        <span class="paper-title">VLM-3R: Vision-Language Models Augmented with Instruction-Aligned 3D Reconstruction</span>
-        <br>
-        <a href="https://zhiwenfan.github.io/">Zhiwen Fan</a>,
-        Jian Zhang,
-        <a href="https://shadowiterator.github.io/">Renjie Li</a>,
-        <a href="https://andy-zd.github.io/">Junge Zhang</a>,
-        <a href="https://chenrunjin.github.io/">Runjin Chen</a>,
-        <strong>Hezhen Hu</strong>, ...
-        <a href="https://scholar.google.com/citations?user=pxFyKAIAAAAJ&hl=en">Atlas Wang</a>,
-        <a href="https://scholar.google.com/citations?user=8KF99lYAAAAJ&hl=en">Rakesh Ranjan</a>,
-        <br>
-        <em>Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2026
-        <br>
-        <a href="https://vlm-3r.github.io/">Project</a>
-        <p>A VLM framework that couples 3D reconstructive instruction tuning with scalable training data curation for 3D reasoning. </p>
-      </td>
-    </tr>
-
-    <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="images/UniSign.png" alt="Uni-Sign paper preview image" width="260" style="border-style: none">
-      </td>
-      <td width="75%" valign="middle">
-        <a href="https://arxiv.org/abs/2501.15187">
-          <span class="paper-title">Uni-Sign: Toward Unified Sign Language Understanding at Scale</span>
-        </a>
-        <br>
-        <a href="https://github.com/ZechengLi19">Zecheng Li</a>,
-        <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a>,
-        <a href="https://scholar.google.com/citations?user=v-ASmMIAAAAJ&hl=en">Weichao Zhao</a>,
-        Kepeng Wu,
-        <strong>Hezhen Hu</strong>,
-        <a href="http://staff.ustc.edu.cn/~lihq/">Houqiang Li</a>,
-        <br>
-        <em>International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2025
-        <br>
-        <p> We propose a large-scale generative pre-training strategy, that eliminates the gap between pre-training and downstream SLU tasks.</p>
-      </td>
-    </tr>
-
-
-    <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="images/PCMA.png" alt="Prior-aware Cross Modality Augmentation Learning paper preview image" width="260" style="border-style: none">
-      </td>
-      <td width="75%" valign="middle">
-        <a href="https://ieeexplore.ieee.org/document/10105511/">
-          <span class="paper-title">Prior-aware Cross Modality Augmentation Learning for Continuous Sign Language Recognition</span>
-        </a>
-        <br>
-        <strong>Hezhen Hu</strong>,
-        <a href="http://home.ustc.edu.cn/~pjh/">Junfu Pu</a>,
-        <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a>,
-        Hang Fang,
-        <a href="http://staff.ustc.edu.cn/~lihq/">Houqiang Li</a>,
-        <br>
-        <em>IEEE Transactions on Multimedia (<strong>TMM</strong>)</em>, 2023
-        <br>
-        <!-- <a href="data/B3DO_ICCV_2011.bib">bibtex</a> / -->
-        <!-- <a href="https://drive.google.com/file/d/1qf4-U5RhSw12O7gzQwW66SMQhs2FWYDW/view?usp=sharing">"smoothing" code</a> -->
-        <p> We propose a novel cross-modality augmentation learning paradigm with prior incorporated for continuous SLR.</p>
-      </td>
-    </tr>
-
-    <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="images/HOIG.png" alt="Hand-Object Interaction Image Generation paper preview image" width="260" style="border-style: none">
-      </td>
-      <td width="75%" valign="middle">
-        <a href="https://arxiv.org/abs/2211.15663">
-          <span class="paper-title">Hand-Object Interaction Image Generation</span>
-        </a>
-        <br>
-        <strong>Hezhen Hu</strong>,
-        <a href="https://scholar.google.com/citations?user=YfV4aCQAAAAJ&hl=en">Weilun Wang</a>,
-        <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a>,
-        <a href="http://staff.ustc.edu.cn/~lihq/">Houqiang Li</a>,
-        <br>
-        <em>Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</em>, 2022
-        <br>
-        <!-- <a href="data/B3DO_ICCV_2011.bib">bibtex</a> / -->
-        <a href="https://play-with-hoi-generation.github.io/">Project</a>
-        <p>We present a new task, i.e., hand-object interaction image generation. This task is challenging and research-worthy in many potential application scenarios, such as online shopping. </p>
-      </td>
-    </tr>
-
-    <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="images/CoSLR.png" alt="Collaborative Multilingual Sign Language Recognition paper preview image" width="260" style="border-style: none">
-      </td>
-      <td width="75%" valign="middle">
-        <a href="https://ieeexplore.ieee.org/document/9954921/">
-          <span class="paper-title">Collaborative Multilingual Sign Language Recognition: A Unified Framework</span>
-        </a>
-        <br>
-        <strong>Hezhen Hu</strong>,
-        <a href="http://home.ustc.edu.cn/~pjh/">Junfu Pu</a>,
-        <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a>,
-        <a href="http://staff.ustc.edu.cn/~lihq/">Houqiang Li</a>,
-        <br>
-        <em>IEEE Transactions on Multimedia (<strong>TMM</strong>)</em>, 2022
-        <br>
-        <!-- <a href="data/B3DO_ICCV_2011.bib">bibtex</a> / -->
-        <!-- <a href="https://drive.google.com/file/d/1qf4-U5RhSw12O7gzQwW66SMQhs2FWYDW/view?usp=sharing">"smoothing" code</a> -->
-        <p>We are the <em><strong>first</strong></em> to explore the multilingual topic in continuous SLR and propose a unified framework targeting this problem. </p>
-      </td>
-    </tr>
-
-    <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="images/SignBERT.png" alt="SignBERT paper preview image" width="260" style="border-style: none">
-      </td>
-      <td width="75%" valign="middle">
-        <a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Hu_SignBERT_Pre-Training_of_Hand-Model-Aware_Representation_for_Sign_Language_Recognition_ICCV_2021_paper.pdf">
-          <span class="paper-title">SignBERT: Pre-Training of Hand-Model-Aware Representation for Sign Language Recognition</span>
-        </a>
-        <br>
-        <strong>Hezhen Hu</strong>,
-        <a href="https://scholar.google.com/citations?user=v-ASmMIAAAAJ&hl=en">Weichao Zhao</a>,
-        <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a>,
-        <a href="http://staff.ustc.edu.cn/~lihq/">Houqiang Li</a>,
-        <br>
-        <em>IEEE International Conference on Computer Vision (<strong>ICCV</strong>)</em>, 2021
-        <br>
-        <!-- <a href="data/B3DO_ICCV_2011.bib">bibtex</a> / -->
-        <!-- <a href="https://drive.google.com/file/d/1qf4-U5RhSw12O7gzQwW66SMQhs2FWYDW/view?usp=sharing">"smoothing" code</a> -->
-        <p>The <em><strong>first</strong></em> self-supervised pre-training framework in isolated SLR. It conducts masked modeling with hand-prior incorporated for better capturing context in the sign language domain.</p>
-      </td>
-    </tr>
-
-    <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="images/MG2T.png" alt="Model-Aware Gesture-to-Gesture Translation paper preview image" width="260" style="border-style: none">
-      </td>
-      <td width="75%" valign="middle">
-        <a href="https://openaccess.thecvf.com/content/CVPR2021/papers/Hu_Model-Aware_Gesture-to-Gesture_Translation_CVPR_2021_paper.pdf">
-          <span class="paper-title">Model-Aware Gesture-to-Gesture Translation</span>
-        </a>
-        <br>
-        <strong>Hezhen Hu</strong>,
-        <a href="https://scholar.google.com/citations?user=YfV4aCQAAAAJ&hl=en">Weilun Wang</a>,
-        <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a>,
-        <a href="https://scholar.google.com/citations?user=v-ASmMIAAAAJ&hl=en">Weichao Zhao</a>,
-        <a href="http://staff.ustc.edu.cn/~lihq/">Houqiang Li</a>,
-        <br>
-        <em>IEEE Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2021
-        <br>
-        <!-- <a href="data/B3DO_ICCV_2011.bib">bibtex</a> / -->
-        <!-- <a href="https://drive.google.com/file/d/1qf4-U5RhSw12O7gzQwW66SMQhs2FWYDW/view?usp=sharing">"smoothing" code</a> -->
-        <p>The <em><strong>first</strong></em> model-aware framework in gesture-to-gesture translation.</p>
-      </td>
-    </tr>
-
-    <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="images/HMA.png" alt="Hand-Model-Aware Sign Language Recognition paper preview image" width="260" style="border-style: none">
-      </td>
-      <td width="75%" valign="middle">
-        <a href="https://ojs.aaai.org/index.php/AAAI/article/view/16247/16054">
-          <span class="paper-title">Hand-Model-Aware Sign Language Recognition</span>
-        </a>
-        <br>
-        <strong>Hezhen Hu</strong>,
-        <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a>,
-        <a href="http://staff.ustc.edu.cn/~lihq/">Houqiang Li</a>,
-        <br>
-        <em>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>)</em>, 2021
-        <br>
-        <!-- <a href="data/B3DO_ICCV_2011.bib">bibtex</a> / -->
-        <!-- <a href="https://drive.google.com/file/d/1qf4-U5RhSw12O7gzQwW66SMQhs2FWYDW/view?usp=sharing">"smoothing" code</a> -->
-        <p>The <em><strong>first</strong></em> model-aware framework in isolated SLR.</p>
-      </td>
-    </tr>
-
-    <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="images/NMFs-CSL.png" alt="NMFs-aware Sign Language Recognition paper preview image" width="260" style="border-style: none">
-      </td>
-      <td width="75%" valign="middle">
-        <a href="https://arxiv.org/abs/2008.10428">
-          <span class="paper-title">Global-local Enhancement Network for NMFs-aware Sign Language Recognition</span>
-        </a>
-        <br>
-        <strong>Hezhen Hu</strong>,
-        <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a>,
-        <a href="http://home.ustc.edu.cn/~pjh/">Junfu Pu</a>,
-        <a href="http://staff.ustc.edu.cn/~lihq/">Houqiang Li</a>,
-        <br>
-        <em>ACM Transactions on Multimedia Computing, Communications, and Applications (<strong>TOMM</strong>)</em>, 2021
-        <br>
-        <!-- <a href="data/B3DO_ICCV_2011.bib">bibtex</a> / -->
-        <!-- <a href="https://drive.google.com/file/d/1qf4-U5RhSw12O7gzQwW66SMQhs2FWYDW/view?usp=sharing">"smoothing" code</a> -->
-        <p>The <em><strong>first</strong></em> dataset explicitly exploring the importance of non-manual features in sign language.</p>
-      </td>
-    </tr>
-        </tbody></table>
-
+        <div class="publication-list">
+          <article id="exmd" class="pub-item">
+            <a class="pub-demo" href="publications/exmd-comparison.mp4" data-player="publication-player" data-title="ExMD group dance comparison" aria-label="Watch ExMD group dance comparison">
+              <video muted loop playsinline preload="none" poster="publications/exmd.jpg" src="publications/exmd.mp4" aria-label="ExMDNet coordinates three and four dancers in 3D. The full video compares ExMDNet with recorded motion and three other methods."></video>
+              <svg class="expand-demo" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m8 0h4v-4"/></svg>
+            </a>
+            <div>
+              <div class="pub-meta"><span>Preprint</span><div class="pub-links"><a href="publications/exmd-comparison.mp4" data-player="publication-player" data-title="ExMD group dance comparison"><svg viewBox="0 0 20 20" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M5 3l12 7-12 7z"/></svg> Full comparison</a></div></div>
+              <h3>ExMD: Modeling Expressive Multi-Dancer Coordination with Large-Scale Automatically Annotated Data</h3>
+              <p class="pub-description">We introduce a large-scale 3D group dance dataset and a simple yet effective method for generating coordinated motion across multiple dancers.</p>
+            </div>
+          </article>
+          <article id="mmhu" class="pub-item">
+            <a class="pub-image" href="images/MMHU.jpg" aria-label="Enlarge figure for MMHU: A Massive-Scale Multimodal Benchmark for Human Behavior Understanding">
+              <img src="images/MMHU.jpg" alt="Human behavior examples from MMHU" width="2247" height="1518" loading="lazy">
+            </a>
+            <div>
+              <div class="pub-meta"><span>Preprint</span><div class="pub-links"><a href="https://arxiv.org/abs/2507.12463">Paper</a><a href="https://mmhu-benchmark.github.io/">Project</a></div></div>
+              <h3><a href="https://arxiv.org/abs/2507.12463">MMHU: A Massive-Scale Multimodal Benchmark for Human Behavior Understanding</a></h3>
+              <p class="authors"><a href="https://shadowiterator.github.io/">Renjie Li</a>, Ruijie Ye, Mingyang Wu, <a href="https://www.haofrankyang.net/">Hao (Frank) Yang</a>, <a href="https://zhiwenfan.github.io/">Zhiwen Fan</a>, <strong>Hezhen Hu*</strong>, <a href="https://vztu.github.io/">Zhengzhong Tu</a></p>
+              <p class="pub-description">A large multimodal benchmark for studying how people behave in autonomous driving.</p>
+            </div>
+          </article>
+          <article id="vlm-3r" class="pub-item">
+            <a class="pub-image" href="images/VLM_3R.png" aria-label="Enlarge figure for VLM-3R: Vision-Language Models Augmented with Instruction-Aligned 3D Reconstruction">
+              <img src="images/VLM_3R.png" alt="Examples of instruction-guided reconstruction" width="1565" height="536" loading="lazy">
+            </a>
+            <div>
+              <div class="pub-meta"><span>CVPR 2026</span><div class="pub-links"><a href="https://arxiv.org/abs/2505.20279">Paper</a><a href="https://vlm-3r.github.io/">Project</a></div></div>
+              <h3><a href="https://arxiv.org/abs/2505.20279">VLM-3R: Vision-Language Models Augmented with Instruction-Aligned 3D Reconstruction</a></h3>
+              <p class="authors"><a href="https://zhiwenfan.github.io/">Zhiwen Fan</a>, Jian Zhang, <a href="https://shadowiterator.github.io/">Renjie Li</a>, <a href="https://andy-zd.github.io/">Junge Zhang</a>, <a href="https://chenrunjin.github.io/">Runjin Chen</a>, <strong>Hezhen Hu</strong>, &hellip;, <a href="https://scholar.google.com/citations?user=pxFyKAIAAAAJ&hl=en">Atlas Wang</a>, <a href="https://scholar.google.com/citations?user=8KF99lYAAAAJ&hl=en">Rakesh Ranjan</a></p>
+              <p class="pub-description">We train vision-language models to reason about 3D scenes through instruction-guided reconstruction.</p>
+            </div>
+          </article>
+          <article id="unisign" class="pub-item">
+            <a class="pub-image" href="images/UniSign.png" aria-label="Enlarge figure for Uni-Sign: Toward Unified Sign Language Understanding at Scale">
+              <img src="images/UniSign.png" alt="Uni-Sign model overview" width="1683" height="609" loading="lazy">
+            </a>
+            <div>
+              <div class="pub-meta"><span>ICLR 2025</span><div class="pub-links"><a href="https://arxiv.org/abs/2501.15187">Paper</a><a href="https://github.com/ZechengLi19/Uni-Sign">Project</a></div></div>
+              <h3><a href="https://arxiv.org/abs/2501.15187">Uni-Sign: Toward Unified Sign Language Understanding at Scale</a></h3>
+              <p class="authors"><a href="https://github.com/ZechengLi19">Zecheng Li</a>, <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a>, <a href="https://scholar.google.com/citations?user=v-ASmMIAAAAJ&hl=en">Weichao Zhao</a>, Kepeng Wu, <strong>Hezhen Hu</strong>, <a href="http://staff.ustc.edu.cn/~lihq/">Houqiang Li</a></p>
+              <p class="pub-description">Generative pre-training connects large-scale sign language data with recognition and translation tasks.</p>
+            </div>
+          </article>
+          <article id="eva" class="pub-item">
+            <a class="pub-image" href="images/EVA.jpg" aria-label="Enlarge figure for Expressive Gaussian Human Avatars from Monocular RGB Video">
+              <img src="images/EVA.jpg" alt="Examples of facial expressions and articulated hands in EVA" width="681" height="459" loading="lazy">
+            </a>
+            <div>
+              <div class="pub-meta"><span>NeurIPS 2024</span><div class="pub-links"><a href="https://arxiv.org/abs/2407.03204">Paper</a><a href="https://evahuman.github.io/">Project</a></div></div>
+              <h3><a href="https://arxiv.org/abs/2407.03204">Expressive Gaussian Human Avatars from Monocular RGB Video</a></h3>
+              <p class="authors"><strong>Hezhen Hu</strong>, <a href="https://zhiwenfan.github.io/">Zhiwen Fan</a>, <a href="https://chikayan.github.io/">Tianhao Wu</a>, <a href="https://scholar.google.com/citations?user=34s2YS0AAAAJ&hl=en">Yihan Xi</a>, <a href="https://seoyoung1215.github.io/">Seoyoung Lee</a>, <a href="https://geopavlakos.github.io/">Georgios Pavlakos</a>, <a href="https://scholar.google.com/citations?user=pxFyKAIAAAAJ&hl=en">Atlas Wang</a></p>
+              <p class="pub-description">EVA learns an animatable avatar with expressive hands and face from a single RGB video, without SMPL-X annotations.</p>
+            </div>
+          </article>
+          <article id="hoig" class="pub-item">
+            <a class="pub-image" href="images/HOIG.png" aria-label="Enlarge figure for Hand-Object Interaction Image Generation">
+              <img src="images/HOIG.png" alt="Generated hand and object interactions" width="903" height="429" loading="lazy">
+            </a>
+            <div>
+              <div class="pub-meta"><span>NeurIPS 2022 <span class="pub-highlight">Spotlight</span></span><div class="pub-links"><a href="https://arxiv.org/abs/2211.15663">Paper</a><a href="https://play-with-hoi-generation.github.io/">Project</a></div></div>
+              <h3><a href="https://arxiv.org/abs/2211.15663">Hand-Object Interaction Image Generation</a></h3>
+              <p class="authors"><strong>Hezhen Hu</strong>, <a href="https://scholar.google.com/citations?user=YfV4aCQAAAAJ&hl=en">Weilun Wang</a>, <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a>, <a href="http://staff.ustc.edu.cn/~lihq/">Houqiang Li</a></p>
+              <p class="pub-description">We introduce the task of generating images of hands interacting with objects.</p>
+            </div>
+          </article>
+          <article id="mg2t" class="pub-item">
+            <a class="pub-image" href="images/MG2T.png" aria-label="Enlarge figure for Model-Aware Gesture-to-Gesture Translation">
+              <img src="images/MG2T.png" alt="Examples of gesture translation" width="1088" height="430" loading="lazy">
+            </a>
+            <div>
+              <div class="pub-meta"><span>CVPR 2021</span><div class="pub-links"><a href="https://openaccess.thecvf.com/content/CVPR2021/papers/Hu_Model-Aware_Gesture-to-Gesture_Translation_CVPR_2021_paper.pdf">Paper</a></div></div>
+              <h3><a href="https://openaccess.thecvf.com/content/CVPR2021/papers/Hu_Model-Aware_Gesture-to-Gesture_Translation_CVPR_2021_paper.pdf">Model-Aware Gesture-to-Gesture Translation</a></h3>
+              <p class="authors"><strong>Hezhen Hu</strong>, <a href="https://scholar.google.com/citations?user=YfV4aCQAAAAJ&hl=en">Weilun Wang</a>, <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a>, <a href="https://scholar.google.com/citations?user=v-ASmMIAAAAJ&hl=en">Weichao Zhao</a>, <a href="http://staff.ustc.edu.cn/~lihq/">Houqiang Li</a></p>
+              <p class="pub-description">The first model-aware framework for gesture-to-gesture translation.</p>
+            </div>
+          </article>
+          <article id="hma" class="pub-item">
+            <a class="pub-image" href="images/HMA.png" aria-label="Enlarge figure for Hand-Model-Aware Sign Language Recognition">
+              <img src="images/HMA.png" alt="Hand model and sign recognition pipeline" width="1174" height="627" loading="lazy">
+            </a>
+            <div>
+              <div class="pub-meta"><span>AAAI 2021</span><div class="pub-links"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/16247/16054">Paper</a></div></div>
+              <h3><a href="https://ojs.aaai.org/index.php/AAAI/article/view/16247/16054">Hand-Model-Aware Sign Language Recognition</a></h3>
+              <p class="authors"><strong>Hezhen Hu</strong>, <a href="http://staff.ustc.edu.cn/~zhwg/">Wengang Zhou</a>, <a href="http://staff.ustc.edu.cn/~lihq/">Houqiang Li</a></p>
+              <p class="pub-description">The first model-aware framework for recognizing isolated signs.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <dialog class="image-viewer" id="paper-viewer" aria-labelledby="figure-title">
+        <header>
+          <h3 id="figure-title"></h3>
+          <button type="button" class="figure-zoom" aria-label="View at original size" title="View at original size" hidden>
+            <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" aria-hidden="true">
+              <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6"/><path class="plus" d="M10 7v6"/>
+            </svg>
+          </button>
+          <form method="dialog">
+            <button aria-label="Close figure" autofocus>
+              <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+            </button>
+          </form>
+        </header>
+        <div class="figure-stage"><img alt=""></div>
+      </dialog>
+      <dialog class="image-viewer" id="humannova-gallery" aria-labelledby="nova-title" aria-describedby="nova-hint" data-base="publications/humannova/">
+        <header>
+          <h3 id="nova-title">HumanNOVA <span id="nova-hint">Drag to rotate</span></h3>
+          <button type="button" class="nova-back" aria-label="Return to grid" hidden>
+            <svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 2h5v5H2zM11 2h5v5h-5zM2 11h5v5H2zM11 11h5v5h-5z"/></svg>
+            <span>Grid</span>
+          </button>
+          <button type="button" class="nova-prev" aria-label="Previous examples">
+            <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+          </button>
+          <span class="nova-count" aria-live="polite" aria-atomic="true"></span>
+          <button type="button" class="nova-next" aria-label="Next examples">
+            <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+          </button>
+          <form method="dialog">
+            <button aria-label="Close gallery" autofocus>
+              <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+            </button>
+          </form>
+        </header>
+        <div class="nova-grid"></div>
+        <footer>
+          <button type="button" class="nova-play" aria-label="Pause rotation"></button>
+          <span class="nova-degrees" aria-hidden="true">0°</span>
+          <input type="range" min="0" max="35" step="1" value="0" aria-label="Rotation angle">
+          <div class="nova-angles" role="group" aria-label="Jump to a view">
+            <button type="button" value="0">0°</button>
+            <button type="button" value="9">90°</button>
+            <button type="button" value="18">180°</button>
+            <button type="button" value="27">270°</button>
+          </div>
+        </footer>
+        <p class="demo-error" hidden>Example unavailable. <a href="https://humannova.github.io/">View the project page</a>.</p>
+      </dialog>
+      <dialog class="demo-player" id="publication-player" aria-labelledby="publication-video-title">
+        <header>
+          <h3 id="publication-video-title">Publication video</h3>
+          <form method="dialog">
+            <button aria-label="Close video" autofocus>
+              <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+            </button>
+          </form>
+        </header>
+        <video controls playsinline preload="none" aria-labelledby="publication-video-title"></video>
+        <p class="demo-error" hidden>Unable to play this video. <a>Open the MP4 directly</a>.</p>
+      </dialog>
+      <script src="publications/previews.js" defer></script>
 
       <!-- ========================= Impact & Outreach ========================= -->
-      <table role="presentation" width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
-        <tr>
-          <td style="padding:20px;width:100%;vertical-align:middle">
-            <h2 id="impact-outreach">Impact &amp; Outreach</h2>
-          </td>
-        </tr>
-      </tbody></table>
+      <section class="impact" aria-labelledby="impact-outreach">
+        <h2 id="impact-outreach">Impact &amp; Outreach</h2>
+        <!-- Lucide icons, ISC license in images/lucide-license.txt -->
+        <article id="ai-cac" class="coalition" aria-labelledby="coalition-title">
+          <strong class="coalition-role"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M18 21a8 8 0 0 0-16 0" /><circle cx="10" cy="8" r="5" /><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3" /></svg>Founding Member</strong>
+          <div>
+            <h3 id="coalition-title"><a href="https://deafequality.org/ai-cac/">AI Communication <span>Access Coalition (AI-CAC)<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg></span></a></h3>
+            <p>I work with Deaf community members, researchers, and developers on guidelines for accessible AI.</p>
+          </div>
+        </article>
 
-      <table class="impact-grid" role="presentation" aria-labelledby="impact-outreach" style="width:100%;border:0px;border-spacing:20px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-        <tr>
+        <div class="impact-projects">
+          <article>
+            <video class="impact-figure hotline" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback
+                   src="impact/public-service.mp4" poster="impact/hefei-poster.jpg"
+                   aria-label="A user signs questions about health insurance and ID cards. A digital avatar replies in Chinese Sign Language alongside text answers."></video>
+            <h3>Sign language in public services</h3>
+            <p>In a major city in Asia, our sign language models help Deaf users call the public service hotline and interact with service robots.</p>
+          </article>
 
-          <!-- Card 1 -->
-          <td class="impact-card" style="width:50%;vertical-align:top;">
-            <div style="text-align:center;">
-              <img src="images/Application.jpg" alt="Sign-language technology deployment example"
-                  style="width:100%; height:180px; object-fit:contain; display:block;">
-            </div>
-            <p style="text-align: justify; text-justify: inter-word; margin-top:10px;">
-              <strong>Deaf-facing deployment:</strong> Our sign-language foundation models support real-world interactions in public services and robotics.
-            </p>
-          </td>
+          <article id="nmfs-csl">
+            <a class="impact-figure sign-pair" href="images/NMFs-CSL.png" aria-label="View the full example of two signs with similar hand movements and different facial expressions">
+              <span><span><img src="images/NMFs-CSL.png" width="1086" height="571" loading="lazy" alt="Signs with similar hand movements and different facial expressions"></span>Reciprocate</span>
+              <span><span><img src="images/NMFs-CSL.png" width="1086" height="571" loading="lazy" alt=""></span>Revenge</span>
+            </a>
+            <h3><a href="https://ustc-slr.github.io/datasets/2020_nmfs_csl/">NMFs-CSL dataset<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg></a> <a class="dataset-paper" href="https://arxiv.org/abs/2008.10428" title="Global-local Enhancement Network for NMFs-aware Sign Language Recognition" aria-label="TOMM 2021 paper: Global-local Enhancement Network for NMFs-aware Sign Language Recognition">(TOMM 2021)</a></h3>
+            <p>We built the first dataset of isolated Chinese signs to focus on non-manual cues. It covers <strong>1,067 signs</strong> in <strong>32,010 videos</strong>.</p>
+          </article>
 
-          <!-- Card 2 -->
-          <td class="impact-card" style="width:50%;vertical-align:top;">
-            <div style="text-align:center;">
-              <img src="images/K12.png" alt="K-12 outreach"
-                  style="width:100%; height:180px; object-fit:contain; display:block;">
-            </div>
-            <p style="text-align: justify; text-justify: inter-word; margin-top:10px;">
-              <strong>K-12 education:</strong> Co-authored an AI textbook series adopted nationwide, distributed across 500+ schools and reaching 300,000+ students.
-            </p>
-          </td>
+          <article>
+            <a class="impact-figure textbooks" href="images/K12.png" aria-label="View the full AI textbook covers for grades 3 and 5">
+              <span><img src="images/K12.png" width="957" height="381" loading="lazy" alt="Grade 3 AI textbook"></span>
+              <span><img src="images/K12.png" width="957" height="381" loading="lazy" alt="Grade 5 AI textbook"></span>
+            </a>
+            <h3>K&ndash;12 AI education</h3>
+            <p>I co-authored an AI textbook series used in <strong>500+ primary schools</strong> across China, reaching an estimated <strong>300,000 students</strong>.</p>
+          </article>
+        </div>
+      </section>
 
-        </tr>
-      </tbody></table>
+      <script src="impact/captions.js" defer></script>
 
-        <table role="presentation" width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
-          <tr>
-            <td class="academic-services">
-              <h2 id="academic-services">Academic Services</h2>
-              <p>
-                I serve as Area Chair (AC) for International Conference on Acoustics, Speech, and Signal Processing (ICASSP) and have reviewed the following Journals and Conferences: 
-              </p>
+      <section class="academic-services" aria-labelledby="academic-services">
+        <h2 id="academic-services">Professional Service</h2>
+        <dl class="service-roles">
+          <dt>Area Chair</dt>
+          <dd>
+            <abbr title="IEEE/CVF Conference on Computer Vision and Pattern Recognition">CVPR</abbr> &middot;
+            <abbr title="IEEE International Conference on Acoustics, Speech, and Signal Processing">ICASSP</abbr> &middot;
+            <abbr title="International Conference on Pattern Recognition">ICPR</abbr>
+          </dd>
+          <dt>Guest Editor</dt>
+          <dd><a href="https://ieee-cas.org/files/ieeecass/2026-08/2026-tcsvt-si-proposal-pub.pdf" title="IEEE Transactions on Circuits and Systems for Video Technology, Special Issue on Spatial Intelligence">IEEE TCSVT</a></dd>
+          <dt>Lead Workshop Organizer</dt>
+          <dd>
+            <a href="https://signm2c.github.io/" title="From Models to Conversations, CHI 2027">CHI</a> &middot;
+            <a href="https://genai4sl.github.io/" title="GenSign, CVPR 2026">CVPR</a> &middot;
+            <a href="https://ai3dcc.github.io/" title="AI3DCC, ICCV 2025">ICCV</a> &middot;
+            <a href="https://sites.google.com/view/3d-humans-eccv2026" title="3D Human Workshop, ECCV 2026">ECCV</a>
+          </dd>
+          <dt>Reviewer</dt>
+          <dd>
+            <details class="reviewing">
+              <summary aria-label="Reviewer for 10 conferences and 5 journals">10 conferences &middot; 5 journals</summary>
               <ul class="service-list">
-                <li> IEEE Conference on Computer Vision and Pattern Recognition (CVPR) </li>
-                <li> International Conference on Computer Vision (ICCV) </li>
-                <li> European Conference on Computer Vision (ECCV) </li>
-                <li> Conference on Neural Information Processing Systems (NeurIPS) </li>
-                <li> International Conference on Learning Representations (ICLR) </li>
-                <li> International Conference on Machine Learning (ICML) </li>
-                <li> Annual Meeting of the Association for Computational Linguistics (ACL) </li>
-                <li> AAAI Conference on Artificial Intelligence (AAAI)  </li>
-                <li> ACM International Conference on Multimedia (ACM MM) </li>
-                <li> International Joint Conference on Artificial Intelligence (IJCAI) </li>
-                <li> IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) </li>
-                <li> International Journal of Computer Vision (IJCV) </li>
-                <li> IEEE Transactions on Multimedia (TMM)  </li>
-                <li> IEEE Transactions on Circuits and Systems for Video Technology (TCSVT) </li>
-                <li> ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM)</li>
+                <li>IEEE Conference on Computer Vision and Pattern Recognition (CVPR)</li>
+                <li>International Conference on Computer Vision (ICCV)</li>
+                <li>European Conference on Computer Vision (ECCV)</li>
+                <li>Conference on Neural Information Processing Systems (NeurIPS)</li>
+                <li>International Conference on Learning Representations (ICLR)</li>
+                <li>International Conference on Machine Learning (ICML)</li>
+                <li>Annual Meeting of the Association for Computational Linguistics (ACL)</li>
+                <li>AAAI Conference on Artificial Intelligence (AAAI)</li>
+                <li>ACM International Conference on Multimedia (ACM MM)</li>
+                <li>International Joint Conference on Artificial Intelligence (IJCAI)</li>
+                <li>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</li>
+                <li>International Journal of Computer Vision (IJCV)</li>
+                <li>IEEE Transactions on Multimedia (TMM)</li>
+                <li>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</li>
+                <li>ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM)</li>
               </ul>
-              <p> I am happy to serve as a reviewer. Please feel free to contact me. 
-              </p>
-              </td>
-          </tr>
-        </tbody></table>
+              <p>I am happy to serve as a reviewer. Please feel free to <a href="mailto:alexhu@utexas.edu">contact me</a>.</p>
+            </details>
+          </dd>
+        </dl>
+      </section>
+
         <table role="presentation" width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
           <tr>
             <td>
               <h2 id="awards">Awards</h2>
               <ul>
                 <!-- <li> Presidential Scholarship, Chinese Academy of Sciences (CAS), 2023 </li> -->
-                <li> <a href="https://e2e3d.github.io/rising_star.html">Rising Star Award for Spatial Intelligence</a>, Finalist, E2E3D Workshop @ CVPR, 2026 </li>
+                <li> <a href="https://e2e3d.github.io/rising_star.html">Rising Star Award for Spatial Intelligence</a>, Finalist @ CVPR, 2026 </li>
                 <li> MSRA "Stars of Tomorrow" Award, 2023 </li>
                 <li> University Excellent Doctoral Dissertation, 2023 </li>
                 <li> Outstanding Graduate Student, 2023  </li>
@@ -486,19 +455,37 @@
             <td style="padding:0px">
               <br>
               <p align="middle">
-                Last updated: January 21, 2025 <br>
+                Last updated: December 12, 2026 <br>
                 Template borrowed from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>. Thanks!
+                <br>
+                This site uses <a href="https://statcounter.com/about/legal/">Statcounter</a> and ClustrMaps to measure traffic. These services may process IP addresses and use cookies.
               </p>
             </td>
           </tr>
         </tbody></table>
-      </td>
-    </tr>
-  </tbody></table>
   </main>
 <div style="width:200px;margin:0 auto" aria-hidden="true">
   <!-- <script type="text/javascript" id="clustrmaps" src="//cdn.clustrmaps.com/map_v2.js?d=jWKtanh3GLIaA7YarJE404P09JqFOL2zKwXMRyyAEBE&cl=ffffff&w=a"></script> -->
   <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=jwZ8W1lDC1lgo8n-1JcyVVxUYRhyT6GKf8Z71oOxWb4"></script>
   </div>
+  <!-- Statcounter for alexhu.top. Skip local and staging previews. -->
+  <script>
+    if (location.hostname === 'alexhu.top' || location.hostname === 'www.alexhu.top') {
+      window.sc_project = 13381401;
+      window.sc_invisible = 1;
+      window.sc_security = '5a8a2998';
+      const counter = document.createElement('script');
+      counter.async = true;
+      counter.src = 'https://www.statcounter.com/counter/counter.js';
+      document.head.appendChild(counter);
+    }
+  </script>
+  <noscript>
+    <div class="statcounter">
+      <a href="https://statcounter.com/" target="_blank" rel="noopener">
+        <img class="statcounter" src="https://c.statcounter.com/13381401/0/5a8a2998/1/" alt="Statcounter" width="1" height="1" referrerpolicy="no-referrer-when-downgrade">
+      </a>
+    </div>
+  </noscript>
 </body>
 </html>
