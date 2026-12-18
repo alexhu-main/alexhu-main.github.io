@@ -260,7 +260,16 @@ li {
   pointer-events: none;
 }
 #exmd video { object-fit: cover; }
-#exmd .pub-demo { width: auto; border-radius: 8px; }
+.pub-item .pub-demo { width: auto; border-radius: 8px; }
+#openlongtail .pub-demo { background: black; }
+#openlongtail .expand-demo {
+  width: 7%;
+  height: auto;
+  padding: 1.4%;
+  right: 2%;
+  bottom: 3%;
+  border-radius: 4px;
+}
 #rodinhuman-paper .pub-demo { background: #f5f7fa; }
 #signbert video { box-sizing: border-box; padding: 8px; }
 .expand-demo {
@@ -422,7 +431,7 @@ li {
     height: 32px;
     gap: 0;
   }
-  #exmd .pub-demo { width: min(100%, 320px); justify-self: center; }
+  .pub-item .pub-demo { width: min(100%, 320px); justify-self: center; }
 }
 @media (max-width: 410px) {
   .pub-heading h2 { font-size: clamp(18px, 5.3vw, 21px); }
